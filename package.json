@@ -1,0 +1,25 @@
+{
+  "name": "opencode-ds-websearch",
+  "version": "1.0.0",
+  "description": "DeepSeek web search for OpenCode: structured filters, content control, retries, quality signals and automatic fallback.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "deepseek",
+    "websearch",
+    "search"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "test": "bun test"
+  }
+}
